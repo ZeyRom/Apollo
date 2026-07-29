@@ -68,6 +68,30 @@ public final class ApolloComponent {
         return LegacyComponentSerializer.legacySection().serialize(component);
     }
 
+    /**
+     * Returns the component parsed from a legacy {@link String} with
+     * ampersand ({@code &}) color codes.
+     *
+     * @param text the legacy string to make into a component
+     * @return the component for this legacy string
+     * @since 1.2.9
+     */
+    public static Component fromLegacyAmpersand(@NonNull String text) {
+        return LegacyComponentSerializer.legacyAmpersand().deserialize(text);
+    }
+
+    /**
+     * Returns this component as a legacy {@link String} with ampersand
+     * ({@code &}) color codes.
+     *
+     * @param component the component to make into a legacy string
+     * @return the legacy string for this component
+     * @since 1.2.9
+     */
+    public static String toLegacyAmpersand(@NonNull Component component) {
+        return LegacyComponentSerializer.legacyAmpersand().serialize(component);
+    }
+
     private ApolloComponent() {
     }
 
