@@ -28,7 +28,7 @@ import io.leangen.geantyref.TypeToken;
 import java.awt.Color;
 
 /**
- * Show player's PvP tier on their Name Tag.
+ * Show player's PvP tier on their Name Tag. Also has a /lctiers command to look up player tiers.
  *
  * @since 1.1.9
  */
