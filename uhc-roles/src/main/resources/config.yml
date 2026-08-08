@@ -1,0 +1,28 @@
+# Configuration du mini-jeu UHC Roles
+world: world
+
+min-players: 2
+countdown-seconds: 30
+grace-period-seconds: 300
+
+# Le rayon (en blocs) du cercle de dispersion des joueurs au debut de la partie.
+scatter-radius: 250
+
+# La bordure de depart et la bordure finale (rayons, en blocs).
+border-initial-radius: 300
+border-final-radius: 30
+
+# Delai (secondes) apres la fin de la grace period avant que la bordure ne commence a se retrecir.
+border-shrink-start-delay-seconds: 300
+# Duree (secondes) du retrecissement de la bordure jusqu'a la taille finale.
+border-shrink-duration-seconds: 900
+
+# Nombre de joueurs vivants a partir duquel le deathmatch se declenche immediatement.
+deathmatch-player-threshold: 4
+
+# Coordonnees du lobby. Si non definies, le spawn du monde est utilise.
+lobby:
+  set: false
+  x: 0.0
+  y: 64.0
+  z: 0.0

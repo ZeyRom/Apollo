@@ -1,0 +1,17 @@
+name: UHCRoles
+version: '${version}'
+main: com.uhcroles.UHCRolesPlugin
+author: UHCRoles
+description: Mini-jeu UHC avec des roles, enrichi par l'API Apollo (Lunar Client).
+softdepend: [Apollo-Bukkit]
+
+commands:
+  uhc:
+    description: Commande principale du mini-jeu UHC Roles.
+    aliases: [uhcroles]
+    usage: /<command> <join|leave|start|stop|role|roles>
+
+permissions:
+  uhcroles.admin:
+    description: Autorise a demarrer/arreter la partie.
+    default: op
